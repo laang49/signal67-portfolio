@@ -8,7 +8,12 @@
  document.body.append(meter)
  const active=new Set()
  let last=scrollY,dir=1,held=false,timer,frame,queued=false,keyboard=false,touchOrigin=0
- const top=el=>el.getBoundingClientRect().top
+ // Use layout coordinates so the entrance transform cannot move the scroll target.
+ const top=el=>{
+  let y=-scrollY
+  for(let n=el;n;n=n.offsetParent)y+=n.offsetTop
+  return y
+ }
  const interactive=()=>document.querySelector('dialog[open]')||document.activeElement?.matches('input,textarea,select,[contenteditable=true]')
  function cancel(){
   clearTimeout(timer)
