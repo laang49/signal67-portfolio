@@ -1,0 +1,8 @@
+* text=auto
+*.png binary
+*.glb binary
+*.woff2 binary
+*.cjs text eol=lf
+*.js text eol=lf
+*.py text eol=lf
+02-Portfolio/03-Studio3D/viewer.js -diff

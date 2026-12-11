@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="ru"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="sections.css"><script defer src="sections.js"></script><title>NOIR — Полировка и защита кузова в Москве</title>
+<meta name="description" content="Концепт московской студии детейлинга. Сравните лак до и после полировки и составьте предварительную смету.">
+<meta property="og:type" content="website"><meta property="og:title" content="NOIR — студия детейлинга"><meta property="og:description" content="Интерактивный осмотр купе, сравнение лака и предварительная смета."><meta property="og:image" content="https://laang49.github.io/signal67-portfolio/04-NOIR/H01.webp">
+<meta name="theme-color" content="#0b0c0d"><link rel="icon" href="data:,">
+<link rel="stylesheet" href="fonts.css"><link rel="stylesheet" href="site.css?v=360">
+<script defer src="domain.js"></script><script defer src="main.js?v=slides"></script><script defer src="gallery.js?v=360"></script>
+</head><body id="top">
+<header><a class="brand" href="#top">NOIR</a><nav><a href="#services">Услуги</a><a href="#result">Результат</a><a href="#works">Работы</a></nav><a href="#estimate">Рассчитать стоимость　<b>→</b></a><button id="menu" aria-haspopup="dialog">Меню　☰</button></header>
+<dialog id="nav"><button data-close>Закрыть　×</button><a href="#services">Услуги</a><a href="#result">Результат</a><a href="#inspection">Обзор 360°</a><a href="#works">Работы</a><a href="#estimate">Рассчитать стоимость</a><a href="#faq">Частые вопросы</a></dialog>
+<main>
+<section class="hero">
+<small>Москва　/　Студия детейлинга</small>
+<h1>Полировка<br> и защита<br> кузова</h1>
+<p>Сравните покрытие под инспекционным светом и узнайте стоимость ухода за вашим автомобилем.</p>
+<div class="heroArt"><picture><source media="(max-width:680px)" srcset="H01-mobile.webp"><img src="H01.webp" alt="Графитовое купе GT-01 под светом студии" fetchpriority="high"></picture></div>
+<div class="actions"><a class="primary" href="#estimate">Рассчитать стоимость　→</a><a class="under" href="#result">Смотреть до и после</a></div>
+</section>
+<div class="bar"><button id="play">▷　Провести светом по кузову</button><span>Демо-проект　/　Signal67</span></div>
+<noscript><p>Для сравнения, обзора и расчёта включите JavaScript. Цены для седана приведены ниже. Это демо без записи.</p></noscript>
+<section id="result"><small>01　/　Результат</small>
+<div class="heading"><h2>До и после полировки</h2><p>На свету видны мелкие риски. Полировка сглаживает их. Глубокие повреждения требуют отдельной оценки.</p></div>
+<div class="compare"><img loading="lazy" src="C01-after.webp" alt="После полировки"><img class="before" loading="lazy" src="C01-before.webp" alt="До обработки"><span>До обработки</span><span>После полировки</span><i></i><input aria-label="Доля кадра до обработки" type="range" min="0" max="100" value="50"></div>
+<div class="caption"><p>Визуализация обработки лака, 3D</p><nav><button data-v="100">Только до</button><button data-v="50">Поровну</button><button data-v="0">Только после</button></nav></div></section>
+<section id="services"><small>02　/　Услуги</small><div class="heading"><h2>Какой уход нужен?</h2><a href="#estimate" id="classLink" class="under">Купе / седан　↓</a></div>
+<div class="split"><div id="serviceList">
+<details name="care" data-service="wash"><summary>Детейлинг-мойка</summary><div><p>Чистый кузов и диски. Удаляем дорожную плёнку бесконтактным составом, моем вручную и сушим воздухом.</p><img loading="lazy" src="D02.webp" alt="Диск GT-01"><div><strong>4 000 ₽ · 2 ч</strong><a href="#estimate">Выбрать　→</a></div></div></details>
+<details name="care" open data-service="polish"><summary>Полировка кузова</summary><div><p>Более чёткие отражения на лаке. Моем кузов, очищаем покрытие и полируем мелкие риски после теста на одном участке.</p><img loading="lazy" src="D03.webp" alt="Свет на двери купе"><div><strong>18 000 ₽ · 8 ч</strong><a href="#estimate">Выбрать　→</a></div></div></details>
+<details name="care" data-service="ceramic"><summary>Полировка и керамика</summary><div><p>Вода легче скатывается с кузова. После мойки и полировки обезжириваем поверхность, наносим керамику и выдерживаем покрытие до отверждения.</p><img loading="lazy" src="C01-after.webp" alt="Лак после коррекции"><div><strong>32 000 ₽ · 1 сутки</strong><a href="#estimate">Выбрать　→</a></div></div></details>
+</div><img id="serviceView" loading="lazy" src="D03.webp" alt="Свет на двери купе"></div></section>
+<section id="inspection"><small>03　/　Интерактивный осмотр</small><div class="heading"><h2>GT-01 в деталях</h2><button class="primary" id="open">Обзор 360°　↗</button></div>
+<div class="stage"><img loading="lazy" src="H01.webp" alt="Купе GT-01"><div class="orbit" hidden>
+ <button id="prev" aria-label="На 15 градусов влево">←</button>
+ <span id="angle" aria-hidden="true">000°</span>
+ <button id="next" aria-label="На 15 градусов вправо">→</button>
+ <button id="zoom" aria-label="Приблизить">+</button>
+ </div></div>
+<div class="zones"><nav><button data-id="1">Кузов</button><button data-id="2">Оптика</button><button data-id="3">Диски</button></nav><button data-id="0">Вернуть вид　↺</button></div>
+<p id="copy" aria-live="polite">Выберите деталь или вращайте автомобиль на 360° пальцем, мышью или стрелками.</p></section>
+<section id="works"><small>04　/　Работы</small><h2>Два характера света</h2>
+<div class="gtInfo"><h3>GT-01　/　Графит</h3><nav aria-label="Ракурс GT-01"><button data-shot="H01" aria-controls="gtShot" aria-pressed="false">Спереди</button><button data-shot="G01" aria-controls="gtShot" aria-pressed="true">Профиль</button><button data-shot="Rear" aria-controls="gtShot" aria-pressed="false">Сзади</button></nav></div>
+<article class="gtGallery"><img id="gtShot" src="G01.webp" loading="lazy" alt="GT-01 в профиль"><img src="D01.webp" loading="lazy" alt="Оптика GT-01"><p>Концепт · Blender Cycles. Скользящий свет после коррекции лака.</p></article>
+<article><img src="G02.webp" loading="lazy" alt="Серебристый кроссовер в студии"><img src="G03.webp" loading="lazy" alt="Задний фонарь Cross-02"><h3>Cross-02　/　Серебро</h3><p>Концепт · Blender Cycles. Мягкое освещение металлика и двойной световод.</p></article></section>
+<section id="estimate"><small>05　/　Смета</small><div class="heading"><h2>Стоимость ухода</h2><button class="under" id="reset">Сбросить　↺</button></div>
+<div class="split"><div><form id="selection"></form><details class="help"><summary>Не знаю, что выбрать</summary><p>Если беспокоит грязь, начните с мойки. Для мелких рисок подойдёт полировка. Для защиты после полировки добавьте керамику.</p></details></div>
+<aside><small>Предварительный расчёт</small><h3 id="car"></h3><div id="lines"></div><output aria-live="polite"></output><p>Цены демонстрационные. Итог зависит от состояния покрытия при осмотре.</p><button id="request" class="primary">Выбрать дату　→</button></aside></div>
+<div class="mobileTotal"><a href="#request">К итогу　↓</a><strong></strong></div></section>
+<section class="case"><small>NOIR　/　Серверная версия</small><h2>После записи</h2><p>Клиент видит время выдачи и пишет в студию. Менеджер подтверждает визиты, владелец назначает цены и выдаёт доступ. В демо доступны макеты кабинетов без отправки заявок.</p><div><a href="04-Client.png"><img loading="lazy" width="1200" height="900" src="04-Client.png" alt="Кабинет клиента">Кабинет клиента ↗</a><a href="05-Studio.png"><img loading="lazy" width="1200" height="900" src="05-Studio.png" alt="Журнал студии">Журнал студии ↗</a></div></section><section id="faq"><small>06　/　Частые вопросы</small><h2>Перед визитом</h2>
+<details><summary>Чем отличаются три пакета?</summary><p>Мойка снимает загрязнения. Полировка включает мойку и коррекцию лака. Третий пакет добавляет защитное керамическое покрытие.</p></details>
+<details><summary>Что может изменить стоимость?</summary><p>После осмотра станет понятно, сколько проходов полировки нужно и требуют ли отдельные панели дополнительной очистки.</p></details>
+<details><summary>Можно ли убрать глубокую царапину?</summary><p>Если царапина прошла через лак до краски, одной полировки недостаточно. Сначала нужно оценить глубину повреждения и толщину покрытия.</p></details>
+<details><summary>Сколько времени займёт работа?</summary><p>Мойка занимает 2–3 часа, полировка — 8–12 часов. С керамикой потребуется от 24 до 36 часов, включая выдержку. Дополнения учитываются отдельно.</p></details>
+<a class="primary" href="#estimate">Вернуться к смете　↑</a></section>
+</main><footer><a class="brand" href="#top">NOIR</a><span>Демо · Без записи</span><a href="https://laang49.github.io/signal67-portfolio/">Signal67 ↗</a></footer>
+<dialog id="booking" aria-labelledby="bookTitle"><button class="exit" data-close aria-label="Закрыть">×</button><small>NOIR　/　Москва</small><h2 id="bookTitle">Сдача автомобиля</h2>
+<form id="draft" novalidate><p id="brief"></p><label>Желаемая дата<input type="date" id="date" required aria-describedby="error"></label>
+<label>Время приёма по Москве<select id="interval"></select></label><p>Это пожелание по времени сдачи автомобиля. Доступность бокса не проверяется.</p>
+<div role="alert" id="error"></div><button class="primary">Подготовить расчёт　→</button></form>
+<div id="review" hidden><pre tabindex="0"></pre><button class="primary" id="copyQuote">Скопировать расчёт</button><p role="status" id="status"></p><button class="under" id="edit">Изменить дату</button></div>
+<button data-close class="under">Изменить услуги</button></dialog></body></html>
+

@@ -1,0 +1,31 @@
+process.chdir(require('path').join(__dirname));const fs=require('fs'),{chromium}=require('playwright-core'),dir='./'
+;fs.mkdirSync("docs",{recursive:true});(async()=>{const b=await chromium.launch({channel:'chrome'});const p=await b.newPage({viewport:{width:1440,height:720}});const src=n=>'data:image/png;base64,'+fs.readFileSync(dir+n+'.png').toString('base64')
+const http=require('http'),root='/signal67-portfolio/04-NOIR/'
+const server=http.createServer((req,res)=>{const file=req.url.split('?')[0].slice(root.length)||'index.html'
+ if(!req.url.startsWith(root)||file.includes('..')||!fs.existsSync(dir+'../../02-Portfolio/04-NOIR/'+file)){res.writeHead(404);res.end();return}
+ res.setHeader('content-type',({js:'application/javascript',css:'text/css',html:'text/html; charset=utf-8',webp:'image/webp'})[file.split('.').pop()]||'application/octet-stream');fs.createReadStream(dir+'../../02-Portfolio/04-NOIR/'+file).pipe(res)})
+await new Promise(r=>server.listen(0,'127.0.0.1',r))
+const url='http://127.0.0.1:'+server.address().port+root
+p.on('pageerror',e=>console.log(e.message));p.on('console',e=>{if(e.type()==='warning'||e.type()==='error')console.log(e.text().slice(0,170))})
+await p.emulateMedia({reducedMotion:'reduce'})
+const assert=require('node:assert/strict')
+p.setDefaultTimeout(5000)
+const errors=[];p.on('pageerror',e=>errors.push(e.message))
+await p.setViewportSize({width:390,height:844})
+await p.clock.install({time:new Date('2026-12-31T20:59:30Z')})
+await p.addInitScript(()=>Object.defineProperty(navigator,'clipboard',{value:{writeText:async t=>window.saved=t}}))
+await p.goto(url)
+await p.click('#request');await p.fill('#date','2027-01-01');await p.click('#draft button')
+await p.click('#copyQuote');assert.match(await p.evaluate(()=>saved),/18.000/)
+await p.clock.fastForward(62000);assert(await p.isVisible('#draft'));assert.match(await p.innerText('#error'),/недоступна/)
+await p.keyboard.press('Escape')
+await p.click('#menu');await p.click('#nav a[href="#works"]');assert(!await p.isVisible('#nav'));assert(p.url().includes('#works'))
+const nojs=await b.newPage({javaScriptEnabled:false});await nojs.goto(url);assert.equal(await nojs.locator('#serviceList details').count(),3)
+const off=await b.newPage({viewport:{width:1280,height:720},reducedMotion:'reduce'});await off.goto(require('url').pathToFileURL(require('path').resolve(dir,'../../02-Portfolio/04-NOIR/index.html')).href)
+await off.click('#open');await off.waitForSelector('.stage.live',{timeout:6000});await off.waitForSelector('.stage canvas[data-ready="144"]')
+await off.click('#prev');assert.equal(await off.innerText('#angle'),'345°')
+const normal=await b.newPage({viewport:{width:400,height:824}});await normal.goto(url)
+await normal.waitForSelector('.heroArt canvas',{timeout:5000});await normal.waitForSelector('.heroArt canvas',{state:'detached',timeout:8500})
+console.log('PASS Moscow rollover, copy, menu, no-JS, offline 360, light',errors)
+server.close()
+await b.close()})().catch(e=>{console.error(e);process.exit(1)})

@@ -1,0 +1,1 @@
+После npm ci в 05-Tools запустите node noir/quote.cjs, node noir/acceptance.cjs, node noir/checkout.cjs и node noir/resilience.cjs. Нужен Chrome. Тесты проверяют в том числе отказ загрузки кадров и работу без сервера.

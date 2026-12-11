@@ -1,0 +1,11 @@
+node_modules/
+.ui-review/
+.cache/
+.env*
+*.blend
+*.blend1
+*.log
+*.key
+*.pem
+.DS_Store
+Thumbs.db

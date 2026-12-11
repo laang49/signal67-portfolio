@@ -1,0 +1,4 @@
+@font-face{font-family:Manrope;src:url(manrope-latin-500-normal.woff2);font-weight:500;font-display:swap;unicode-range:U+0000-024F,U+2000-206F,U+20BD,U+2122}
+@font-face{font-family:Manrope;src:url(manrope-cyrillic-500-normal.woff2);font-weight:500;font-display:swap;unicode-range:U+0400-052F}
+@font-face{font-family:Manrope;src:url(manrope-latin-700-normal.woff2);font-weight:700;font-display:swap;unicode-range:U+0000-024F,U+2000-206F,U+20BD,U+2122}
+@font-face{font-family:Manrope;src:url(manrope-cyrillic-700-normal.woff2);font-weight:700;font-display:swap;unicode-range:U+0400-052F}
