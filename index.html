@@ -1,0 +1,35 @@
+<!doctype html><html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="stylesheet" href="sections.css"><script defer src="sections.js"></script><title>Signal67 · Избранные проекты</title><link rel="stylesheet" href="fonts.css"><style>
+*{box-sizing:border-box}body{max-width:1620px;margin:auto;padding:0 5%;font:500 16px Manrope,sans-serif;color:#191a1c;background:#fafaf9}header,footer,section,b{display:flex;justify-content:space-between;align-items:center;gap:14px}header,footer{padding:28px 0;border-bottom:1px solid #d5d5d4;font-size:14px}strong{font:bold 30px Arial;letter-spacing:-2px}em{color:#e84010;font-style:normal}h1{font-size:clamp(48px,6.6vw,110px);letter-spacing:-.07em;margin:0;line-height:1.08}section{margin:6vh 0;align-items:end}p{margin:0;max-width:300px;line-height:1.5;color:#535456}main{display:grid;grid-template-columns:1fr 1fr;gap:32px 22px}a{text-decoration:none;color:inherit;display:block}figure{margin:0;aspect-ratio:1.52;overflow:hidden;border-radius:18px;background:radial-gradient(#fafaf5,#ddded9);display:grid;place-items:center;position:relative}img{position:absolute;height:90%;transition:transform .45s}a:hover img{transform:scale(1.05)}b{font-size:24px;margin:16px 0 5px;letter-spacing:-1px}small,footer{color:#555;font-size:14px}main a:nth-child(3) figure{background:#111119;color:white}main a:nth-child(3) img{height:100%;width:100%;object-fit:cover}a:last-child{grid-column:1/-1;border-top:1px solid #ccc;padding-bottom:24px}footer{border-top:1px solid #ccc;border-bottom:0}a:hover b{color:#bd3911}@media(max-width:780px){main{grid-template-columns:1fr}section{display:block}p{margin-top:20px}header,footer{font-size:12px}b{font-size:21px}}@media(prefers-reduced-motion:reduce){img{transition:none}}
+main .noir{grid-column:1/-1;color:#f7f5f0;container-type:inline-size}
+.noir figure{display:flex;flex-direction:column;align-items:flex-start;justify-content:center;aspect-ratio:3.1;background:#0b0c0e;isolation:isolate}
+.noir img{inset:0 0 0 auto;width:76%;height:100%;object-fit:cover;object-position:50% 28%;mask-image:linear-gradient(90deg,transparent,#000 43%);z-index:-1;transition:transform .48s cubic-bezier(.25,1,.5,1)}
+.noir:hover img{transform:scale(1.025)}
+.noir figcaption{margin-left:6%;display:grid;justify-items:start;gap:1.55cqw}
+.noir .wordmark{font-size:8cqw;line-height:1;font-weight:500;letter-spacing:.13em}
+.noir .type{color:#d5b990;font-size:clamp(12px,1.08cqw,20px);letter-spacing:.14em;text-transform:uppercase}
+.noir .visit{display:flex;align-items:center;gap:12px;border-bottom:1px solid #ffffff65;padding:0 0 6px;margin-top:2.5cqw;font-size:clamp(14px,1.25cqw,21px)}
+.noir .visit span{color:#d5b990;transition:transform .28s ease-out}
+.noir:is(:hover,:focus-visible) .visit span{transform:translate(3px,-3px)}
+.noir:focus-visible{outline:3px solid #bd3911;outline-offset:5px;border-radius:18px}
+@container(max-width:720px){
+ .noir figure{aspect-ratio:1.65}
+ .noir img{width:89%;object-position:22% center;mask-image:linear-gradient(90deg,transparent,#0006 29%,#000 64%)}
+ .noir figcaption{gap:3cqw}
+ .noir .wordmark{font-size:11cqw}
+ .noir .visit{margin-top:7cqw}
+}
+@container(max-width:470px){
+ .noir figure{aspect-ratio:1.13;justify-content:flex-start}
+ .noir img{height:80%;top:auto;object-position:65% 36%;mask-image:linear-gradient(transparent 9%,#000 38%,#000 61%,#0002)}
+ .noir figcaption{margin:7% 0 0 7%;gap:3cqw}
+ .noir .wordmark{font-size:14cqw}
+ .noir .type{font-size:11px}
+ .noir .visit{position:absolute;bottom:7%;margin:0}
+}
+@media(prefers-reduced-motion:reduce){.noir img,.noir .visit span{transition:none}.noir:hover img,.noir:is(:hover,:focus-visible) .visit span{transform:none}}</style><header><strong>signal<em>67</em></strong><span>Москва &nbsp; / &nbsp; Портфолио</span></header>
+<section><h1>Избранные проекты</h1><p>Разрабатываю сайты и онлайн-сервисы для малого бизнеса.</p></section>
+<main><a class="noir" href="04-NOIR/index.html"><figure><img src="04-NOIR/D01.webp" alt="" fetchpriority="high"><figcaption><span class="type">Студия детейлинга</span><span class="wordmark">NOIR</span><span class="visit">Открыть проект <span aria-hidden="true">↗</span></span></figcaption></figure></a>
+<a href="03-Studio3D/index.html"><figure><img src="03-Studio3D/paper.png" alt="Светлая колонка с латунным регулятором"></figure><b>Forma F01 <span>↗</span></b><small>Витрина товара · 3D и выбор цвета</small></a>
+<a href="02-BookingBot/index.html"><figure><img src="studio.png" alt="Тёмный интерфейс записи в студию"></figure><b>Контур <span>↗</span></b><small>Бронирование студии · Выбор услуги и времени</small></a>
+<a href="01-PriceList/index.html"><b>Signal Price <span>↗</span></b><small>Проверка прайсов Excel · Поиск дублей и экспорт отчёта</small></a></main>
+<footer><span>Signal67 · 2026</span><span>Демонстрационные проекты</span></footer></html>

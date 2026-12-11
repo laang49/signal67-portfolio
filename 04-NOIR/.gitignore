@@ -1,0 +1,7 @@
+*.glb
+*.gltf
+*.blend*
+*.bin
+*.offline.js
+*.fbx
+*.obj
